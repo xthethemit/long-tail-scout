@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Tail Scout — Solana New-Pool Brief</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0;
+         line-height: 1.5; background: #0b0e13; color: #e8ecf1; }
+  main { max-width: 880px; margin: 0 auto; padding: 24px 16px 48px; }
+  a { color: #7cc4ff; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { margin-top: 36px; font-size: 1.25rem; }
+  .sub { color: #9aa7b5; margin: 0 0 8px; }
+  .meta { background: #141a22; border: 1px solid #26313f; border-radius: 10px;
+          padding: 12px 16px; margin: 16px 0; }
+  .card { background: #12161d; border: 1px solid #26313f; border-radius: 12px;
+          padding: 16px 18px; margin: 14px 0; }
+  .card header { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .card h3 { margin: 0; font-size: 1.15rem; }
+  .rank { color: #9aa7b5; font-weight: 600; }
+  .score { margin-left: auto; background: #14532d; color: #b7f4c7;
+           padding: 2px 10px; border-radius: 999px; font-weight: 700; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+          gap: 8px 18px; margin: 12px 0; }
+  .grid span { display: block; color: #9aa7b5; font-size: .8rem; text-transform: uppercase;
+               letter-spacing: .04em; }
+  .notes li { margin: 2px 0; }
+  .clean { color: #b7f4c7; }
+  .src { color: #9aa7b5; font-size: .9rem; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border-bottom: 1px solid #26313f; text-align: left; padding: 6px 8px;
+           vertical-align: top; }
+  footer { margin-top: 40px; color: #9aa7b5; font-size: .9rem;
+           border-top: 1px solid #26313f; padding-top: 14px; }
+  code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Long Tail Scout — Daily Brief</h1>
+  <p class="sub">An autonomous agent that scans brand-new <strong>Solana</strong> liquidity
+  pools, applies five written risk rules, and publishes the survivors — every figure
+  traceable to its source.</p>
+  <p class="sub">Data: <a href="https://www.coingecko.com/en/api">CoinGecko API</a> ·
+  Code: <a href="https://github.com/xthethemit/long-tail-scout">github.com/xthethemit/long-tail-scout</a></p>
+
+  <div class="meta">
+    <strong>Latest run:</strong> 2026-12-08 11:52 UTC
+    (2026-12-08 18:52 WIB) · Network: Solana ·
+    Pools scanned: 40 · Shortlisted: 4 ·
+    Rejected: 36<br>
+    Raw run record: <a href="latest.json">latest.json</a> — every number below appears in it.
+  </div>
+
+  <h2>Shortlist</h2>
+  
+    <article class="card">
+      <header>
+        <span class="rank">#1</span>
+        <h3>Thorwx / SOL</h3>
+        <span class="score">75/100</span>
+      </header>
+      <div class="grid">
+        <div><span>Reserve</span><strong>$76,278</strong></div>
+        <div><span>FDV</span><strong>$41,190</strong></div>
+        <div><span>Pool age</span><strong>1 min</strong></div>
+        <div><span>24h volume</span><strong>$7,286</strong></div>
+        <div><span>Txns (1h)</span><strong>31 (27 buys / 4 sells)</strong></div>
+        <div><span>Unique traders (1h)</span><strong>27</strong></div>
+        <div><span>Mint authority</span><strong>—</strong></div>
+        <div><span>Freeze authority</span><strong>—</strong></div>
+        <div><span>Holders</span><strong>not yet indexed</strong></div>
+        <div><span>Top-10 share</span><strong>not yet indexed</strong></div>
+      </div>
+      <ul class="notes"><li>modest liquidity: reserve $76,278 (-10)</li><li>pool is only 1 minutes old (-15)</li></ul>
+      <p class="src">Source: <a href="https://www.geckoterminal.com/solana/pools/8821xydDH1xPb3rk1Vb5r4iG4wsN2gcfjxXp7hYPGZ6o">GeckoTerminal pool page</a>
+      · Token: <code>B1SpmycF7zZek8ZcbyHjpY97QUQ1e1MwoLpAeVbxBAGS</code></p>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">#2</span>
+        <h3>STAS / SOL</h3>
+        <span class="score">65/100</span>
+      </header>
+      <div class="grid">
+        <div><span>Reserve</span><strong>$1,065,111</strong></div>
+        <div><span>FDV</span><strong>$1,078,261</strong></div>
+        <div><span>Pool age</span><strong>0 min</strong></div>
+        <div><span>24h volume</span><strong>$183</strong></div>
+        <div><span>Txns (1h)</span><strong>17 (17 buys / 0 sells)</strong></div>
+        <div><span>Unique traders (1h)</span><strong>5</strong></div>
+        <div><span>Mint authority</span><strong>no</strong></div>
+        <div><span>Freeze authority</span><strong>no</strong></div>
+        <div><span>Holders</span><strong>not yet indexed</strong></div>
+        <div><span>Top-10 share</span><strong>not yet indexed</strong></div>
+      </div>
+      <ul class="notes"><li>pool is only 0 minutes old (-15)</li><li>only 17 transactions in the last hour (-20)</li></ul>
+      <p class="src">Source: <a href="https://www.geckoterminal.com/solana/pools/GwkGFTdU9qgRmcYMmkNGrPUz1shophUmWyKjTnVwt5Y4">GeckoTerminal pool page</a>
+      · Token: <code>4PHehMvwPHnKRjgRUUKyfEeZ8anXfayHG2bokAVMCbYn</code></p>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">#3</span>
+        <h3>UOX / SOL</h3>
+        <span class="score">65/100</span>
+      </header>
+      <div class="grid">
+        <div><span>Reserve</span><strong>$303,682</strong></div>
+        <div><span>FDV</span><strong>$21,644,416</strong></div>
+        <div><span>Pool age</span><strong>1 min</strong></div>
+        <div><span>24h volume</span><strong>$146,336</strong></div>
+        <div><span>Txns (1h)</span><strong>9 (9 buys / 0 sells)</strong></div>
+        <div><span>Unique traders (1h)</span><strong>8</strong></div>
+        <div><span>Mint authority</span><strong>no</strong></div>
+        <div><span>Freeze authority</span><strong>no</strong></div>
+        <div><span>Holders</span><strong>not yet indexed</strong></div>
+        <div><span>Top-10 share</span><strong>not yet indexed</strong></div>
+      </div>
+      <ul class="notes"><li>pool is only 1 minutes old (-15)</li><li>only 9 transactions in the last hour (-20)</li></ul>
+      <p class="src">Source: <a href="https://www.geckoterminal.com/solana/pools/6ViWKPb7oBkxGPCjYf7G1G97E22F5Gx5QudYwLkPUi1G">GeckoTerminal pool page</a>
+      · Token: <code>RSzYfotR83DwL1gxDBcwUSaLSJA8vtbwK7UpVSApump</code></p>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">#4</span>
+        <h3>100001 / SOL</h3>
+        <span class="score">60/100</span>
+      </header>
+      <div class="grid">
+        <div><span>Reserve</span><strong>$9,594</strong></div>
+        <div><span>FDV</span><strong>$46,962</strong></div>
+        <div><span>Pool age</span><strong>1 min</strong></div>
+        <div><span>24h volume</span><strong>$462</strong></div>
+        <div><span>Txns (1h)</span><strong>58 (35 buys / 23 sells)</strong></div>
+        <div><span>Unique traders (1h)</span><strong>12</strong></div>
+        <div><span>Mint authority</span><strong>no</strong></div>
+        <div><span>Freeze authority</span><strong>no</strong></div>
+        <div><span>Holders</span><strong>not yet indexed</strong></div>
+        <div><span>Top-10 share</span><strong>not yet indexed</strong></div>
+      </div>
+      <ul class="notes"><li>thin liquidity: reserve $9,594 (-25)</li><li>pool is only 1 minutes old (-15)</li></ul>
+      <p class="src">Source: <a href="https://www.geckoterminal.com/solana/pools/7ub6t2W4oT9PsduWYGXRp57rsdAsfEi7XHAdh37zkh3g">GeckoTerminal pool page</a>
+      · Token: <code>CmKwYtMV9VCCSSNx7Z96bpw8Y491xtGrKZB6egyapump</code></p>
+    </article>
+
+  <h2>Rejected pools (36)</h2>
+  <p class="sub">Rejected mechanically by the hard floors (reserve &lt; $5,000, or final
+  score &lt; 40). Data: CoinGecko API.</p>
+  <table>
+    <tr><th>Pool</th><th>Score</th><th>Rejection reason</th></tr>
+    <tr><td>Tail / PUMP</td><td>60</td><td>reserve $2,963 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>fomo / SOL</td><td>60</td><td>reserve $1,794 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>Hanukkah / SOL</td><td>60</td><td>reserve $1,973 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>POPPY / SOL</td><td>60</td><td>reserve $1,550 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>Monkeypox / SOL</td><td>60</td><td>reserve $3,319 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>Heh / SOL</td><td>60</td><td>reserve $1,751 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>$NAENAE / SOL</td><td>60</td><td>reserve $71 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>CATHAT / SOL</td><td>40</td><td>reserve $1,277 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>$BAGUETTE / SOL</td><td>60</td><td>reserve $2,235 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>👍 / SOL</td><td>40</td><td>reserve $1,338 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>CATHAT / SOL</td><td>40</td><td>reserve $1,361 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>👍 / SOL</td><td>40</td><td>reserve $1,338 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>👍 / SOL</td><td>40</td><td>reserve $1,337 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>PINKBIRTHDAY / SOL</td><td>40</td><td>reserve $1,402 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>BGC / SOL</td><td>40</td><td>reserve $1,338 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>MIKE / wXMR</td><td>60</td><td>reserve $2,729 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>WEIRDCAT / SOL</td><td>60</td><td>reserve $34 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>HABIBO / SOL</td><td>60</td><td>reserve $4,270 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>FATXMAS / SOL</td><td>40</td><td>reserve $1,340 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>$RENT / SOL</td><td>60</td><td>reserve $1,470 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>ICG / PUMP</td><td>60</td><td>reserve $2,685 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>CPN / HOODx</td><td>40</td><td>reserve $2,464 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>Dookie / SOL</td><td>40</td><td>reserve $1,358 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>INUX / SOL</td><td>60</td><td>reserve $27 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>WEIRDCAT / SOL</td><td>60</td><td>reserve $440 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>无所吊谓 / SOL</td><td>60</td><td>reserve $3,712 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>TEST 3 / SOL</td><td>60</td><td>reserve $1,445 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>mmrich / SOL</td><td>60</td><td>reserve $475 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>DWInc / SOL</td><td>60</td><td>reserve $1,688 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>$8 / SOL</td><td>60</td><td>reserve $3,449 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>PREMYUM / SOL</td><td>40</td><td>reserve $1,385 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>CALLWHEEL / PUMP</td><td>60</td><td>reserve $2,567 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>Looong / SOL</td><td>60</td><td>reserve $1,644 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>$MOODG / SOL</td><td>60</td><td>reserve $75 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>OPIUMBIRD / SOL</td><td>40</td><td>reserve $1,355 is below the $5,000 minimum — too thin to exit</td></tr><tr><td>poop / SOL</td><td>60</td><td>reserve $16 is below the $5,000 minimum — too thin to exit</td></tr>
+  </table>
+
+  <h2>The risk rules</h2>
+  <p class="sub">Every pool starts at 100 points; rules deduct points and record a reason.
+  Hard floors: reserve below $5,000 or a final score
+  below 40 reject a pool outright. Full definitions are in
+  <a href="https://github.com/xthethemit/long-tail-scout#the-risk-rules">the README</a>.</p>
+  <table>
+    <tr><th>Rule</th><th>Points</th></tr>
+    <tr><td><code>mint_authority_live</code></td><td>-35</td></tr><tr><td><code>liquidity_under_25k</code></td><td>-25</td></tr><tr><td><code>liquidity_under_100k</code></td><td>-10</td></tr><tr><td><code>top10_over_60pct</code></td><td>-30</td></tr><tr><td><code>top10_over_40pct</code></td><td>-15</td></tr><tr><td><code>very_few_holders</code></td><td>-10</td></tr><tr><td><code>age_under_10min</code></td><td>-15</td></tr><tr><td><code>age_under_60min</code></td><td>-5</td></tr><tr><td><code>h1_txns_under_20</code></td><td>-20</td></tr><tr><td><code>h1_one_sided_flow</code></td><td>-10</td></tr>
+  </table>
+
+  <footer>
+    Data: <a href="https://www.coingecko.com/en/api">CoinGecko API</a> (Onchain API — Solana new pools + token info).
+    Risk rules are fixed and documented in the repository. This page is generated from the
+    engine's latest run record by <code>build_page.py</code>. Research tooling, not
+    financial advice.
+  </footer>
+</main>
+</body>
+</html>

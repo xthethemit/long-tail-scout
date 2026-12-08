@@ -13,6 +13,19 @@ human only reviews pools that survived all five rules.
 Built for the **Long Tail Hackathon** (Superteam × CoinGecko), **AI Agents**
 track. The project was designed and built during the hackathon (December 2026).
 
+## Live brief
+
+**https://xthethemit.github.io/long-tail-scout/** — the latest run, rendered as
+a static page: the ranked shortlist with per-rule reasons, the rejected pools
+with their rejection reasons, and the full rule table. The page is generated
+from the engine's run record by `build_page.py`; the raw record it was built
+from is published alongside it as
+[`docs/latest.json`](docs/latest.json).
+
+![The live brief page: shortlist cards with scores, metrics, and risk notes](assets/brief-page.png)
+
+![Running the engine: 40 pools scanned, 4 shortlisted, 36 rejected](assets/terminal-run.png)
+
 ## Quickstart
 
 ```bash
@@ -36,6 +49,12 @@ Outputs land in `output/`:
 
 Options: `--pages N` (20 pools per page), `--top N` (shortlist size),
 `--outdir PATH`.
+
+To rebuild the public brief page from the latest run:
+
+```bash
+python3 build_page.py       # writes docs/index.html + docs/latest.json
+```
 
 ## The risk rules
 
@@ -89,7 +108,8 @@ Solana is the chain under observation, end to end:
 
 - **Phase 1 (done):** filter engine — live fetch, enrichment, five written
   risk rules, ranked shortlist + brief output.
-- **Phase 2:** public brief page (GitHub Pages) rendering the latest run.
+- **Phase 2 (done):** public brief page on GitHub Pages, generated from the
+  latest run record (`build_page.py`), with the raw JSON published beside it.
 - **Phase 3:** demo video (≤ 3 min) and submission packaging.
 
 ## Notes

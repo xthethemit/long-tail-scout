@@ -1,0 +1,1530 @@
+{
+  "run_at": "2026-12-08T11:52:46.884163+00:00",
+  "network": "solana",
+  "pools_scanned": 40,
+  "shortlist": [
+    {
+      "pool_address": "8821xydDH1xPb3rk1Vb5r4iG4wsN2gcfjxXp7hYPGZ6o",
+      "pool_name": "Thorwx / SOL",
+      "base_token_address": "B1SpmycF7zZek8ZcbyHjpY97QUQ1e1MwoLpAeVbxBAGS",
+      "base_token_symbol": "Thorwx",
+      "score": 75,
+      "status": "shortlisted",
+      "rejection_reason": null,
+      "flags": [
+        "liquidity_under_100k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "modest liquidity: reserve $76,278 (-10)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 76278.3053,
+        "fdv_usd": "41190.12442",
+        "pool_created_at": "2026-12-08T11:51:51Z",
+        "pool_age_minutes": 0.9,
+        "volume_usd_h24": "7286.1747972162",
+        "txns_h1": 31,
+        "buys_h1": 27,
+        "sells_h1": 4,
+        "unique_traders_h1": 27,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 1.038961038961039
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/8821xydDH1xPb3rk1Vb5r4iG4wsN2gcfjxXp7hYPGZ6o",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/B1SpmycF7zZek8ZcbyHjpY97QUQ1e1MwoLpAeVbxBAGS/info"
+      }
+    },
+    {
+      "pool_address": "GwkGFTdU9qgRmcYMmkNGrPUz1shophUmWyKjTnVwt5Y4",
+      "pool_name": "\u202eSTAS / SOL",
+      "base_token_address": "4PHehMvwPHnKRjgRUUKyfEeZ8anXfayHG2bokAVMCbYn",
+      "base_token_symbol": "\u202eSTAS",
+      "score": 65,
+      "status": "shortlisted",
+      "rejection_reason": null,
+      "flags": [
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "pool is only 0 minutes old (-15)",
+        "only 17 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1065110.8693,
+        "fdv_usd": "1078260.725",
+        "pool_created_at": "2026-12-08T11:52:19Z",
+        "pool_age_minutes": 0.5,
+        "volume_usd_h24": "182.5698120014",
+        "txns_h1": 17,
+        "buys_h1": 17,
+        "sells_h1": 0,
+        "unique_traders_h1": 5,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": null
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/GwkGFTdU9qgRmcYMmkNGrPUz1shophUmWyKjTnVwt5Y4",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4PHehMvwPHnKRjgRUUKyfEeZ8anXfayHG2bokAVMCbYn/info"
+      }
+    },
+    {
+      "pool_address": "6ViWKPb7oBkxGPCjYf7G1G97E22F5Gx5QudYwLkPUi1G",
+      "pool_name": "UOX / SOL",
+      "base_token_address": "RSzYfotR83DwL1gxDBcwUSaLSJA8vtbwK7UpVSApump",
+      "base_token_symbol": "UOX",
+      "score": 65,
+      "status": "shortlisted",
+      "rejection_reason": null,
+      "flags": [
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "pool is only 1 minutes old (-15)",
+        "only 9 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 303681.5053,
+        "fdv_usd": "21644415.9790738",
+        "pool_created_at": "2026-12-08T11:52:05Z",
+        "pool_age_minutes": 0.7,
+        "volume_usd_h24": "146336.466606558",
+        "txns_h1": 9,
+        "buys_h1": 9,
+        "sells_h1": 0,
+        "unique_traders_h1": 8,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/6ViWKPb7oBkxGPCjYf7G1G97E22F5Gx5QudYwLkPUi1G",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/RSzYfotR83DwL1gxDBcwUSaLSJA8vtbwK7UpVSApump/info"
+      }
+    },
+    {
+      "pool_address": "7ub6t2W4oT9PsduWYGXRp57rsdAsfEi7XHAdh37zkh3g",
+      "pool_name": "100001 / SOL",
+      "base_token_address": "CmKwYtMV9VCCSSNx7Z96bpw8Y491xtGrKZB6egyapump",
+      "base_token_symbol": "100001",
+      "score": 60,
+      "status": "shortlisted",
+      "rejection_reason": null,
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $9,594 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 9593.8569,
+        "fdv_usd": "46962.04806",
+        "pool_created_at": "2026-12-08T11:52:06Z",
+        "pool_age_minutes": 0.7,
+        "volume_usd_h24": "461.6108888254",
+        "txns_h1": 58,
+        "buys_h1": 35,
+        "sells_h1": 23,
+        "unique_traders_h1": 12,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/7ub6t2W4oT9PsduWYGXRp57rsdAsfEi7XHAdh37zkh3g",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CmKwYtMV9VCCSSNx7Z96bpw8Y491xtGrKZB6egyapump/info"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "pool_address": "Bpgxy6krC6ckkB4PoqbMg6MaY3Nsr8SGehHSuCfAxw6g",
+      "pool_name": "Tail / PUMP",
+      "base_token_address": "Ak7JkAr3nNnUCuP5tcqKxXFaRAYd3Pu3fqzUFLbjpump",
+      "base_token_symbol": "Tail",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $2,963 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $2,963 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 2963.2826,
+        "fdv_usd": "3459.286896",
+        "pool_created_at": "2026-12-08T11:52:13Z",
+        "pool_age_minutes": 0.6,
+        "volume_usd_h24": "934.6681669973",
+        "txns_h1": 40,
+        "buys_h1": 23,
+        "sells_h1": 17,
+        "unique_traders_h1": 12,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": null
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/Bpgxy6krC6ckkB4PoqbMg6MaY3Nsr8SGehHSuCfAxw6g",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Ak7JkAr3nNnUCuP5tcqKxXFaRAYd3Pu3fqzUFLbjpump/info"
+      }
+    },
+    {
+      "pool_address": "5VtWGLiNCUsr23SBftUgMWZXYo7eniqbkPurPBW97EzE",
+      "pool_name": "fomo / SOL",
+      "base_token_address": "43MckuR1j6cVgYdyZnLCeMJScibZR4pHLHiRsp2Xpump",
+      "base_token_symbol": "fomo",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,794 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,794 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1793.7913,
+        "fdv_usd": "2332.493809",
+        "pool_created_at": "2026-12-08T11:52:10Z",
+        "pool_age_minutes": 0.6,
+        "volume_usd_h24": "330.6696445068",
+        "txns_h1": 20,
+        "buys_h1": 18,
+        "sells_h1": 2,
+        "unique_traders_h1": 17,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": null
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/5VtWGLiNCUsr23SBftUgMWZXYo7eniqbkPurPBW97EzE",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/43MckuR1j6cVgYdyZnLCeMJScibZR4pHLHiRsp2Xpump/info"
+      }
+    },
+    {
+      "pool_address": "49Gw1P4QyQtZki7NuuRg6APpfFNc239MNq1cjHsMssJY",
+      "pool_name": "Hanukkah / SOL",
+      "base_token_address": "6URV935S6mdk2MVtd1unMd3Ec51EKhzGe8Ny4PRapump",
+      "base_token_symbol": "Hanukkah",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,973 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,973 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1972.5118,
+        "fdv_usd": "2699.018918",
+        "pool_created_at": "2026-12-08T11:52:09Z",
+        "pool_age_minutes": 0.6,
+        "volume_usd_h24": "2207.8541561031",
+        "txns_h1": 40,
+        "buys_h1": 25,
+        "sells_h1": 15,
+        "unique_traders_h1": 25,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": null
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/49Gw1P4QyQtZki7NuuRg6APpfFNc239MNq1cjHsMssJY",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6URV935S6mdk2MVtd1unMd3Ec51EKhzGe8Ny4PRapump/info"
+      }
+    },
+    {
+      "pool_address": "DVrYiJkvucMeEEXG2P8RF5jKJAXoP7iVYFhmtJeNPkJx",
+      "pool_name": "POPPY / SOL",
+      "base_token_address": "YsUrjBESknnWJqV71SkGiLKYFMUCHcVbqBrdtkapump",
+      "base_token_symbol": "POPPY",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,550 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,550 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1550.4088,
+        "fdv_usd": "1990.650632",
+        "pool_created_at": "2026-12-08T11:52:08Z",
+        "pool_age_minutes": 0.6,
+        "volume_usd_h24": "1004.963541142",
+        "txns_h1": 44,
+        "buys_h1": 29,
+        "sells_h1": 15,
+        "unique_traders_h1": 24,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": null
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/DVrYiJkvucMeEEXG2P8RF5jKJAXoP7iVYFhmtJeNPkJx",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/YsUrjBESknnWJqV71SkGiLKYFMUCHcVbqBrdtkapump/info"
+      }
+    },
+    {
+      "pool_address": "65PgL4HUeThFMEf3y3yft47JYvqViZWje6MH38js2qDk",
+      "pool_name": "Monkeypox / SOL",
+      "base_token_address": "6d7Km5fM3dDc6TE3orRXgkc9DVDTnEdzsPVewXQhpump",
+      "base_token_symbol": "Monkeypox",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $3,319 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $3,319 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 3319.1037,
+        "fdv_usd": "5789.280236",
+        "pool_created_at": "2026-12-08T11:52:06Z",
+        "pool_age_minutes": 0.7,
+        "volume_usd_h24": "4449.3067206651",
+        "txns_h1": 158,
+        "buys_h1": 94,
+        "sells_h1": 64,
+        "unique_traders_h1": 83,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": null
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/65PgL4HUeThFMEf3y3yft47JYvqViZWje6MH38js2qDk",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6d7Km5fM3dDc6TE3orRXgkc9DVDTnEdzsPVewXQhpump/info"
+      }
+    },
+    {
+      "pool_address": "3TWLjC1SXD5RLiniwdxuEyzoiX5sXc57Cy7bWykEkuYk",
+      "pool_name": "Heh / SOL",
+      "base_token_address": "AivtFyzCAjKKL6fdPUH3GCggCtyiDnABX2PgRCPcpump",
+      "base_token_symbol": "Heh",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,751 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,751 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1750.7336,
+        "fdv_usd": "2157.286186",
+        "pool_created_at": "2026-12-08T11:52:05Z",
+        "pool_age_minutes": 0.7,
+        "volume_usd_h24": "2029.6275874906",
+        "txns_h1": 67,
+        "buys_h1": 35,
+        "sells_h1": 32,
+        "unique_traders_h1": 30,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 20.77922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/3TWLjC1SXD5RLiniwdxuEyzoiX5sXc57Cy7bWykEkuYk",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/AivtFyzCAjKKL6fdPUH3GCggCtyiDnABX2PgRCPcpump/info"
+      }
+    },
+    {
+      "pool_address": "BjWWTkKTn88QUp7HgZfkncGv3H1g4ymbA14JcLZG9xyw",
+      "pool_name": "$NAENAE / SOL",
+      "base_token_address": "26GnR8gyvX5yzpossjG1PUBWpDBW9L74vtAXH8GJpump",
+      "base_token_symbol": "$NAENAE",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $71 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $71 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 71.025,
+        "fdv_usd": "157.09540484",
+        "pool_created_at": "2026-12-08T11:52:00Z",
+        "pool_age_minutes": 0.8,
+        "volume_usd_h24": "335.6853676536",
+        "txns_h1": 93,
+        "buys_h1": 52,
+        "sells_h1": 41,
+        "unique_traders_h1": 18,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 20.77922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/BjWWTkKTn88QUp7HgZfkncGv3H1g4ymbA14JcLZG9xyw",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/26GnR8gyvX5yzpossjG1PUBWpDBW9L74vtAXH8GJpump/info"
+      }
+    },
+    {
+      "pool_address": "32BoBVJ8tB6pU71GsMX3d1NNC6D4Cw3W5HZMz3heMNMr",
+      "pool_name": "CATHAT / SOL",
+      "base_token_address": "5v8pRWPSadzDFyvCMJ9xSzfYCYvas8UhRvnFxGsApump",
+      "base_token_symbol": "CATHAT",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,277 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,277 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 7 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1277.4547,
+        "fdv_usd": "3220.40123",
+        "pool_created_at": "2026-12-08T11:51:57Z",
+        "pool_age_minutes": 0.8,
+        "volume_usd_h24": "8.3768417729",
+        "txns_h1": 7,
+        "buys_h1": 4,
+        "sells_h1": 3,
+        "unique_traders_h1": 2,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/32BoBVJ8tB6pU71GsMX3d1NNC6D4Cw3W5HZMz3heMNMr",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/5v8pRWPSadzDFyvCMJ9xSzfYCYvas8UhRvnFxGsApump/info"
+      }
+    },
+    {
+      "pool_address": "EcsT1hg9aqtvtZtTAbGknTvEkixcTuRXDRoF9orZC8Ja",
+      "pool_name": "$BAGUETTE / SOL",
+      "base_token_address": "Cv24DzPHmGk3VXeh24ccim1xKtzRmokF9UenQ3E5pump",
+      "base_token_symbol": "$BAGUETTE",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $2,235 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $2,235 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 2234.8688,
+        "fdv_usd": "5670.781636",
+        "pool_created_at": "2026-12-08T11:51:52Z",
+        "pool_age_minutes": 0.9,
+        "volume_usd_h24": "112.2504747022",
+        "txns_h1": 30,
+        "buys_h1": 18,
+        "sells_h1": 12,
+        "unique_traders_h1": 5,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 22.857142857142858
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/EcsT1hg9aqtvtZtTAbGknTvEkixcTuRXDRoF9orZC8Ja",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Cv24DzPHmGk3VXeh24ccim1xKtzRmokF9UenQ3E5pump/info"
+      }
+    },
+    {
+      "pool_address": "C9tGdGrqyoF7p5Xq5kVPeFUmnqX7WDUtzRJygfcuCtJf",
+      "pool_name": "\ud83d\udc4d / SOL",
+      "base_token_address": "28bxqoXUNkBRoh1gngqE4juX7kbra97QDm2VN3A2pump",
+      "base_token_symbol": "\ud83d\udc4d",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,338 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,338 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 1 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1338.2703,
+        "fdv_usd": "1686.757368",
+        "pool_created_at": "2026-12-08T11:51:51Z",
+        "pool_age_minutes": 0.9,
+        "volume_usd_h24": "1.1907274532",
+        "txns_h1": 1,
+        "buys_h1": 1,
+        "sells_h1": 0,
+        "unique_traders_h1": 1,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 21.818181818181817
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/C9tGdGrqyoF7p5Xq5kVPeFUmnqX7WDUtzRJygfcuCtJf",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/28bxqoXUNkBRoh1gngqE4juX7kbra97QDm2VN3A2pump/info"
+      }
+    },
+    {
+      "pool_address": "6QY3ZsYzw9vNcUkuSkkeBv4mXC8N5mk1P8tSjd4qiFFq",
+      "pool_name": "CATHAT / SOL",
+      "base_token_address": "4RKdq4LTWwi3LyZxXGjMZHt1RfrGaZA56hBUpVcApump",
+      "base_token_symbol": "CATHAT",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,361 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,361 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 2 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1361.4786,
+        "fdv_usd": "1715.720034",
+        "pool_created_at": "2026-12-08T11:51:50Z",
+        "pool_age_minutes": 0.9,
+        "volume_usd_h24": "1.1269956284",
+        "txns_h1": 2,
+        "buys_h1": 2,
+        "sells_h1": 0,
+        "unique_traders_h1": 1,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/6QY3ZsYzw9vNcUkuSkkeBv4mXC8N5mk1P8tSjd4qiFFq",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4RKdq4LTWwi3LyZxXGjMZHt1RfrGaZA56hBUpVcApump/info"
+      }
+    },
+    {
+      "pool_address": "92qMxmANCbAYv1iGG4eArcdf8p5Kc2Ea3NqvKTw9ZibW",
+      "pool_name": "\ud83d\udc4d / SOL",
+      "base_token_address": "28bxWDUDXUuhts8RMfn91jddbB6LGRyevdTNQaDwpump",
+      "base_token_symbol": "\ud83d\udc4d",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,338 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,338 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 1 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1338.2703,
+        "fdv_usd": "1686.753648",
+        "pool_created_at": "2026-12-08T11:51:49Z",
+        "pool_age_minutes": 1.0,
+        "volume_usd_h24": "1.1907248268",
+        "txns_h1": 1,
+        "buys_h1": 1,
+        "sells_h1": 0,
+        "unique_traders_h1": 1,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 21.818181818181817
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/92qMxmANCbAYv1iGG4eArcdf8p5Kc2Ea3NqvKTw9ZibW",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/28bxWDUDXUuhts8RMfn91jddbB6LGRyevdTNQaDwpump/info"
+      }
+    },
+    {
+      "pool_address": "6hF5ceJAJDym2E8a3MNt8oGvWb5PbzaH9fDbBLfnKJqq",
+      "pool_name": "\ud83d\udc4d / SOL",
+      "base_token_address": "28bxPzbZ9sNyQRYRzL3ycSPcRFz3uQCj2grY9nigpump",
+      "base_token_symbol": "\ud83d\udc4d",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,337 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,337 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 1 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1337.3963,
+        "fdv_usd": "1686.753652",
+        "pool_created_at": "2026-12-08T11:51:48Z",
+        "pool_age_minutes": 1.0,
+        "volume_usd_h24": "1.1907248297",
+        "txns_h1": 1,
+        "buys_h1": 1,
+        "sells_h1": 0,
+        "unique_traders_h1": 1,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 21.818181818181817
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/6hF5ceJAJDym2E8a3MNt8oGvWb5PbzaH9fDbBLfnKJqq",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/28bxPzbZ9sNyQRYRzL3ycSPcRFz3uQCj2grY9nigpump/info"
+      }
+    },
+    {
+      "pool_address": "A4dHo9qFTd5gDKG8QMzi1idyZAuKxXkDpFeGa5gWFN5p",
+      "pool_name": "PINKBIRTHDAY / SOL",
+      "base_token_address": "8fx6bzYnaWfGb9XqnxpBcJZ17kNkckDVaL4NAF6XY3gS",
+      "base_token_symbol": "PINKBIRTHDAY",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,402 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,402 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 8 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1402.0875,
+        "fdv_usd": "1753.470679",
+        "pool_created_at": "2026-12-08T11:51:44Z",
+        "pool_age_minutes": 1.0,
+        "volume_usd_h24": "199.2866544717",
+        "txns_h1": 8,
+        "buys_h1": 4,
+        "sells_h1": 4,
+        "unique_traders_h1": 4,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 20.77922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/A4dHo9qFTd5gDKG8QMzi1idyZAuKxXkDpFeGa5gWFN5p",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8fx6bzYnaWfGb9XqnxpBcJZ17kNkckDVaL4NAF6XY3gS/info"
+      }
+    },
+    {
+      "pool_address": "8uQo8E1ecVtA8ZXomS7GMzfEdY2jLSEh4DxHvp496WPZ",
+      "pool_name": "BGC / SOL",
+      "base_token_address": "45Tp9pg4h9UhWeEooz8meTVqAKXKn2tdFqq9ifu1pump",
+      "base_token_symbol": "BGC",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,338 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,338 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 1 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1338.0251,
+        "fdv_usd": "1685.583727",
+        "pool_created_at": "2026-12-08T11:51:41Z",
+        "pool_age_minutes": 1.1,
+        "volume_usd_h24": "0.9930069568",
+        "txns_h1": 1,
+        "buys_h1": 1,
+        "sells_h1": 0,
+        "unique_traders_h1": 1,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 35.064935064935064
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/8uQo8E1ecVtA8ZXomS7GMzfEdY2jLSEh4DxHvp496WPZ",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/45Tp9pg4h9UhWeEooz8meTVqAKXKn2tdFqq9ifu1pump/info"
+      }
+    },
+    {
+      "pool_address": "D1BpoNWCDitnFz52boJwzrSFxH8kZuJeC1D1QwcUiVzg",
+      "pool_name": "MIKE / wXMR",
+      "base_token_address": "3Gy2rVppAG4qTChE4oR3CsMkXzHfGT3K5w6aqQ8Spump",
+      "base_token_symbol": "MIKE",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $2,729 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $2,729 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 2728.548,
+        "fdv_usd": "3460.224585",
+        "pool_created_at": "2026-12-08T11:51:40Z",
+        "pool_age_minutes": 1.1,
+        "volume_usd_h24": "1746.8463990965",
+        "txns_h1": 32,
+        "buys_h1": 17,
+        "sells_h1": 15,
+        "unique_traders_h1": 17,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 2.077922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/D1BpoNWCDitnFz52boJwzrSFxH8kZuJeC1D1QwcUiVzg",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/3Gy2rVppAG4qTChE4oR3CsMkXzHfGT3K5w6aqQ8Spump/info"
+      }
+    },
+    {
+      "pool_address": "Gs7jcrFyHwyMZWAaAZTyZjh5M84if9Ni42LnRcVagcRG",
+      "pool_name": "WEIRDCAT / SOL",
+      "base_token_address": "7RnjVyRJyYuUpeoR2WRxGN3rJroMuxJYfuthC8V3pump",
+      "base_token_symbol": "WEIRDCAT",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $34 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $34 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 34.4691,
+        "fdv_usd": "81.528271",
+        "pool_created_at": "2026-12-08T11:51:36Z",
+        "pool_age_minutes": 1.2,
+        "volume_usd_h24": "250.1897187282",
+        "txns_h1": 101,
+        "buys_h1": 45,
+        "sells_h1": 56,
+        "unique_traders_h1": 16,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 20.77922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/Gs7jcrFyHwyMZWAaAZTyZjh5M84if9Ni42LnRcVagcRG",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7RnjVyRJyYuUpeoR2WRxGN3rJroMuxJYfuthC8V3pump/info"
+      }
+    },
+    {
+      "pool_address": "3wwQ7UQmeSYyiFcQMQqZSeUuU4hsZV99RZ3ogvjhA6X6",
+      "pool_name": "HABIBO / SOL",
+      "base_token_address": "Jw8yfetkVSweqVb3YBrc5q9s4HJbSRVP3gbikdLpump",
+      "base_token_symbol": "HABIBO",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $4,270 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $4,270 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 4269.5938,
+        "fdv_usd": "5459.545466",
+        "pool_created_at": "2026-12-08T11:51:35Z",
+        "pool_age_minutes": 1.2,
+        "volume_usd_h24": "844.4900190235",
+        "txns_h1": 166,
+        "buys_h1": 92,
+        "sells_h1": 74,
+        "unique_traders_h1": 16,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/3wwQ7UQmeSYyiFcQMQqZSeUuU4hsZV99RZ3ogvjhA6X6",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Jw8yfetkVSweqVb3YBrc5q9s4HJbSRVP3gbikdLpump/info"
+      }
+    },
+    {
+      "pool_address": "F3iiouVWkLodKUALPVg8GM7L4gh8zwpeUM9jf1epG6Lx",
+      "pool_name": "FATXMAS / SOL",
+      "base_token_address": "ErLSDwYYEbaqSYjrdhw147zmFtqfEzyd2MvENWW8pump",
+      "base_token_symbol": "FATXMAS",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,340 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,340 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 1 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1339.6213,
+        "fdv_usd": "1688.444965",
+        "pool_created_at": "2026-12-08T11:51:33Z",
+        "pool_age_minutes": 1.2,
+        "volume_usd_h24": "3.0195879611",
+        "txns_h1": 1,
+        "buys_h1": 1,
+        "sells_h1": 0,
+        "unique_traders_h1": 1,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/F3iiouVWkLodKUALPVg8GM7L4gh8zwpeUM9jf1epG6Lx",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/ErLSDwYYEbaqSYjrdhw147zmFtqfEzyd2MvENWW8pump/info"
+      }
+    },
+    {
+      "pool_address": "CpnkTCVUKnsuVrE48SV7nGvJh52AD7cSEofuVMy3GzfV",
+      "pool_name": "$RENT / SOL",
+      "base_token_address": "JAJ9fre37PJMtk7QJ2mQj6xWWRstfAb5emt3XNNcpump",
+      "base_token_symbol": "$RENT",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,470 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,470 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1469.607,
+        "fdv_usd": "3769.90542",
+        "pool_created_at": "2026-12-08T11:51:27Z",
+        "pool_age_minutes": 1.3,
+        "volume_usd_h24": "340.2271831031",
+        "txns_h1": 68,
+        "buys_h1": 42,
+        "sells_h1": 26,
+        "unique_traders_h1": 9,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/CpnkTCVUKnsuVrE48SV7nGvJh52AD7cSEofuVMy3GzfV",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JAJ9fre37PJMtk7QJ2mQj6xWWRstfAb5emt3XNNcpump/info"
+      }
+    },
+    {
+      "pool_address": "EhNwCnWAx2dhJppnXJjeKeGqWM1dKP5hGUfxihrQZtaw",
+      "pool_name": "ICG / PUMP",
+      "base_token_address": "ADvxQCyg6CoUxLBXLMNTeGutpd4CXExDkd6y8x19WEi3",
+      "base_token_symbol": "ICG",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $2,685 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $2,685 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 2684.6314,
+        "fdv_usd": "3444.159411",
+        "pool_created_at": "2026-12-08T11:51:24Z",
+        "pool_age_minutes": 1.4,
+        "volume_usd_h24": "2219.7346661946",
+        "txns_h1": 59,
+        "buys_h1": 32,
+        "sells_h1": 27,
+        "unique_traders_h1": 32,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 2.077922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/EhNwCnWAx2dhJppnXJjeKeGqWM1dKP5hGUfxihrQZtaw",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/ADvxQCyg6CoUxLBXLMNTeGutpd4CXExDkd6y8x19WEi3/info"
+      }
+    },
+    {
+      "pool_address": "5vC7Mhbzz2GDZK498RPwS8arACg7VA3yektRekf71NmC",
+      "pool_name": "CPN / HOODx",
+      "base_token_address": "Cdb4umjsZzEMVLxk3jdn5BhBXnhi9XGceuCGjPEFpump",
+      "base_token_symbol": "CPN",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $2,464 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $2,464 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 1 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 2463.5169,
+        "fdv_usd": "3106.388513",
+        "pool_created_at": "2026-12-08T11:51:23Z",
+        "pool_age_minutes": 1.4,
+        "volume_usd_h24": "0.9762757545",
+        "txns_h1": 1,
+        "buys_h1": 1,
+        "sells_h1": 0,
+        "unique_traders_h1": 1,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 1.038961038961039
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/5vC7Mhbzz2GDZK498RPwS8arACg7VA3yektRekf71NmC",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Cdb4umjsZzEMVLxk3jdn5BhBXnhi9XGceuCGjPEFpump/info"
+      }
+    },
+    {
+      "pool_address": "EV7diTXeMV1tCFfH34k2YfY8NuKxepzG3YZLnKAF2SLq",
+      "pool_name": "Dookie / SOL",
+      "base_token_address": "HdcFvNMGr5BBkku3kC6s4UNUxQsPyYd4VogD8TMEpump",
+      "base_token_symbol": "Dookie",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,358 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,358 (-25)",
+        "pool is only 1 minutes old (-15)",
+        "only 11 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1357.6775,
+        "fdv_usd": "1710.855426",
+        "pool_created_at": "2026-12-08T11:51:19Z",
+        "pool_age_minutes": 1.5,
+        "volume_usd_h24": "20.4104030134",
+        "txns_h1": 11,
+        "buys_h1": 9,
+        "sells_h1": 2,
+        "unique_traders_h1": 6,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 21.818181818181817
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/EV7diTXeMV1tCFfH34k2YfY8NuKxepzG3YZLnKAF2SLq",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HdcFvNMGr5BBkku3kC6s4UNUxQsPyYd4VogD8TMEpump/info"
+      }
+    },
+    {
+      "pool_address": "VgQyFWqiM1janK5HYkuRESxPTSkEGr2jpTANp2S1TEB",
+      "pool_name": "INUX / SOL",
+      "base_token_address": "6wRAutngWhvrSnkJ1KJmtGRZSYdHenjyZNYn4RSppump",
+      "base_token_symbol": "INUX",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $27 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $27 (-25)",
+        "pool is only 1 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 27.0807,
+        "fdv_usd": "44.57360652",
+        "pool_created_at": "2026-12-08T11:51:19Z",
+        "pool_age_minutes": 1.5,
+        "volume_usd_h24": "372.2807751336",
+        "txns_h1": 78,
+        "buys_h1": 32,
+        "sells_h1": 46,
+        "unique_traders_h1": 17,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 35.064935064935064
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/VgQyFWqiM1janK5HYkuRESxPTSkEGr2jpTANp2S1TEB",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6wRAutngWhvrSnkJ1KJmtGRZSYdHenjyZNYn4RSppump/info"
+      }
+    },
+    {
+      "pool_address": "9RXtqcCM1fndc64x1CGjf8QLDMpqMEwREMW1qwk4JxRX",
+      "pool_name": "WEIRDCAT / SOL",
+      "base_token_address": "cvoG8SM24QzxMHZb7bjP1kqQsRETr3XAoYqSHWFpump",
+      "base_token_symbol": "WEIRDCAT",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $440 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $440 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 440.3544,
+        "fdv_usd": "1703.8783268",
+        "pool_created_at": "2026-12-08T11:51:09Z",
+        "pool_age_minutes": 1.6,
+        "volume_usd_h24": "661.3998022479",
+        "txns_h1": 147,
+        "buys_h1": 83,
+        "sells_h1": 64,
+        "unique_traders_h1": 13,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 20.77922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/9RXtqcCM1fndc64x1CGjf8QLDMpqMEwREMW1qwk4JxRX",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cvoG8SM24QzxMHZb7bjP1kqQsRETr3XAoYqSHWFpump/info"
+      }
+    },
+    {
+      "pool_address": "2Vu3pb3TRnePXFp2unHufNUtPH12VG6dNXsfjXK5nbhY",
+      "pool_name": "\u65e0\u6240\u540a\u8c13 / SOL",
+      "base_token_address": "EaYp7JuKDv2LCdrupGMEatAKDQqa4wnJZkbvChNAj123",
+      "base_token_symbol": "\u65e0\u6240\u540a\u8c13",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $3,712 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $3,712 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 3711.57,
+        "fdv_usd": "27922.66721",
+        "pool_created_at": "2026-12-08T11:51:08Z",
+        "pool_age_minutes": 1.6,
+        "volume_usd_h24": "775.5823662388",
+        "txns_h1": 374,
+        "buys_h1": 193,
+        "sells_h1": 181,
+        "unique_traders_h1": 146,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/2Vu3pb3TRnePXFp2unHufNUtPH12VG6dNXsfjXK5nbhY",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EaYp7JuKDv2LCdrupGMEatAKDQqa4wnJZkbvChNAj123/info"
+      }
+    },
+    {
+      "pool_address": "4rmW41UKoi6EdavG3eU2kAdvRVFNzaLNfAYttMJnzhTy",
+      "pool_name": "TEST 3 / SOL",
+      "base_token_address": "8uT1z3tMeEhyUCYSpg5ic1U1AGe62K83VYqu2rWWpump",
+      "base_token_symbol": "TEST 3",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,445 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,445 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1445.435,
+        "fdv_usd": "3647.905774",
+        "pool_created_at": "2026-12-08T11:51:07Z",
+        "pool_age_minutes": 1.7,
+        "volume_usd_h24": "28.9297389362",
+        "txns_h1": 22,
+        "buys_h1": 12,
+        "sells_h1": 10,
+        "unique_traders_h1": 5,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/4rmW41UKoi6EdavG3eU2kAdvRVFNzaLNfAYttMJnzhTy",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8uT1z3tMeEhyUCYSpg5ic1U1AGe62K83VYqu2rWWpump/info"
+      }
+    },
+    {
+      "pool_address": "HB2eKCHjRzTRBPvNkzjWeK61mf2V9eSSvWkM4iAH88ja",
+      "pool_name": "mmrich / SOL",
+      "base_token_address": "98BXU3UBTut555tEbyFJvQjtuzgSf7ucmqhsKWBkpump",
+      "base_token_symbol": "mmrich",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $475 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $475 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 474.9716,
+        "fdv_usd": "1380.926291",
+        "pool_created_at": "2026-12-08T11:51:04Z",
+        "pool_age_minutes": 1.7,
+        "volume_usd_h24": "1464.8014884826",
+        "txns_h1": 93,
+        "buys_h1": 55,
+        "sells_h1": 38,
+        "unique_traders_h1": 5,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/HB2eKCHjRzTRBPvNkzjWeK61mf2V9eSSvWkM4iAH88ja",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/98BXU3UBTut555tEbyFJvQjtuzgSf7ucmqhsKWBkpump/info"
+      }
+    },
+    {
+      "pool_address": "8LvvFFDn4gD2VNCx7RT6n8YnF5CbnjxgxrCP8Fgn1xqN",
+      "pool_name": "DWInc / SOL",
+      "base_token_address": "GDnYkEctwykzsWpzrWV7j9cCCfkgTjnmzP1QFmUnpump",
+      "base_token_symbol": "DWInc",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,688 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,688 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1688.3672,
+        "fdv_usd": "5095.444576",
+        "pool_created_at": "2026-12-08T11:51:04Z",
+        "pool_age_minutes": 1.7,
+        "volume_usd_h24": "46.4551599953",
+        "txns_h1": 28,
+        "buys_h1": 17,
+        "sells_h1": 11,
+        "unique_traders_h1": 2,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/8LvvFFDn4gD2VNCx7RT6n8YnF5CbnjxgxrCP8Fgn1xqN",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GDnYkEctwykzsWpzrWV7j9cCCfkgTjnmzP1QFmUnpump/info"
+      }
+    },
+    {
+      "pool_address": "GP7BDTJ7NTC5VVupsnyW2EsQky1AAoVRsFWeGBqQveyo",
+      "pool_name": "$8 / SOL",
+      "base_token_address": "86eVJz37VhYWa4eQEY4NzLZHeVH93iE9rx5m1tn5pump",
+      "base_token_symbol": "$8",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $3,449 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $3,449 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 3448.8471,
+        "fdv_usd": "8806.019812",
+        "pool_created_at": "2026-12-08T11:50:58Z",
+        "pool_age_minutes": 1.8,
+        "volume_usd_h24": "129.2328553845",
+        "txns_h1": 35,
+        "buys_h1": 20,
+        "sells_h1": 15,
+        "unique_traders_h1": 5,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/GP7BDTJ7NTC5VVupsnyW2EsQky1AAoVRsFWeGBqQveyo",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/86eVJz37VhYWa4eQEY4NzLZHeVH93iE9rx5m1tn5pump/info"
+      }
+    },
+    {
+      "pool_address": "6eeDSh7ZFgrnMc1ahFdfCWFpMVx8rPqddFHSiNmK8Yep",
+      "pool_name": "PREMYUM / SOL",
+      "base_token_address": "F3P21qNUfSiuaFgfMKM4igUJ17NEQTozXKNLBB8jpump",
+      "base_token_symbol": "PREMYUM",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,385 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,385 (-25)",
+        "pool is only 2 minutes old (-15)",
+        "only 15 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1385.3452,
+        "fdv_usd": "1747.882722",
+        "pool_created_at": "2026-12-08T11:50:56Z",
+        "pool_age_minutes": 1.8,
+        "volume_usd_h24": "145.2732375495",
+        "txns_h1": 15,
+        "buys_h1": 11,
+        "sells_h1": 4,
+        "unique_traders_h1": 9,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/6eeDSh7ZFgrnMc1ahFdfCWFpMVx8rPqddFHSiNmK8Yep",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/F3P21qNUfSiuaFgfMKM4igUJ17NEQTozXKNLBB8jpump/info"
+      }
+    },
+    {
+      "pool_address": "JDFhbDPwcHf8TMCsc5JhvGG2x2kpLgdnwgEmBqRUYS76",
+      "pool_name": "CALLWHEEL / PUMP",
+      "base_token_address": "CLpM6rNNbkuTxHPmnmJQ7ytQpMhFAUNtBMgr1tRyjLCC",
+      "base_token_symbol": "CALLWHEEL",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $2,567 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $2,567 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 2567.2385,
+        "fdv_usd": "3135.127877",
+        "pool_created_at": "2026-12-08T11:50:52Z",
+        "pool_age_minutes": 1.9,
+        "volume_usd_h24": "1570.4001415203",
+        "txns_h1": 36,
+        "buys_h1": 19,
+        "sells_h1": 17,
+        "unique_traders_h1": 17,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 2.077922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/JDFhbDPwcHf8TMCsc5JhvGG2x2kpLgdnwgEmBqRUYS76",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/CLpM6rNNbkuTxHPmnmJQ7ytQpMhFAUNtBMgr1tRyjLCC/info"
+      }
+    },
+    {
+      "pool_address": "3HWGLT2t2zEKCAZXNFLPiXEfJSTASJPY6xLzkmTbxJWo",
+      "pool_name": "Looong / SOL",
+      "base_token_address": "ADKg9CQFE2BUG4CrUzDsYEejYtgg3nJ4aJkHvMikpump",
+      "base_token_symbol": "Looong",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,644 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,644 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1644.0054,
+        "fdv_usd": "1812.579369",
+        "pool_created_at": "2026-12-08T11:50:51Z",
+        "pool_age_minutes": 1.9,
+        "volume_usd_h24": "955.5794338244",
+        "txns_h1": 62,
+        "buys_h1": 22,
+        "sells_h1": 40,
+        "unique_traders_h1": 18,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 21.818181818181817
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/3HWGLT2t2zEKCAZXNFLPiXEfJSTASJPY6xLzkmTbxJWo",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/ADKg9CQFE2BUG4CrUzDsYEejYtgg3nJ4aJkHvMikpump/info"
+      }
+    },
+    {
+      "pool_address": "AhqatcgiywME7zYfjF4BCrK8Rerudajpu4WdoBWSQETk",
+      "pool_name": "$MOODG / SOL",
+      "base_token_address": "5Fi9hkmv3bQ5Cph963aCGHzmHJ9oasSNzA3HYnpipump",
+      "base_token_symbol": "$MOODG",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $75 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $75 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 74.6805,
+        "fdv_usd": "179.97871708",
+        "pool_created_at": "2026-12-08T11:50:47Z",
+        "pool_age_minutes": 2.0,
+        "volume_usd_h24": "1526.3815392281",
+        "txns_h1": 140,
+        "buys_h1": 78,
+        "sells_h1": 62,
+        "unique_traders_h1": 15,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 44.15584415584416
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/AhqatcgiywME7zYfjF4BCrK8Rerudajpu4WdoBWSQETk",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/5Fi9hkmv3bQ5Cph963aCGHzmHJ9oasSNzA3HYnpipump/info"
+      }
+    },
+    {
+      "pool_address": "9CVN41SVYy2X2uHobX6uJHj1B8BWWigkBLK5XWVg1bGE",
+      "pool_name": "OPIUMBIRD / SOL",
+      "base_token_address": "64cbkjC4f8CtmBjEak9UvqzPGR5VXxXJnwfm8CA1EZrf",
+      "base_token_symbol": "OPIUMBIRD",
+      "score": 40,
+      "status": "rejected",
+      "rejection_reason": "reserve $1,355 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min",
+        "h1_txns_under_20"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $1,355 (-25)",
+        "pool is only 2 minutes old (-15)",
+        "only 13 transactions in the last hour (-20)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 1355.182,
+        "fdv_usd": "1869.424264",
+        "pool_created_at": "2026-12-08T11:50:44Z",
+        "pool_age_minutes": 2.0,
+        "volume_usd_h24": "589.8072800374",
+        "txns_h1": 13,
+        "buys_h1": 6,
+        "sells_h1": 7,
+        "unique_traders_h1": 6,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 20.77922077922078
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/9CVN41SVYy2X2uHobX6uJHj1B8BWWigkBLK5XWVg1bGE",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/64cbkjC4f8CtmBjEak9UvqzPGR5VXxXJnwfm8CA1EZrf/info"
+      }
+    },
+    {
+      "pool_address": "GtUeZFxPkVay8Xo6rpTsQZM6ctPynwfCRbZXjXiXk5MS",
+      "pool_name": "poop / SOL",
+      "base_token_address": "7aQizqrJte19kXqpvwL7RdoNxmiNArctLUtxZytzpump",
+      "base_token_symbol": "poop",
+      "score": 60,
+      "status": "rejected",
+      "rejection_reason": "reserve $16 is below the $5,000 minimum \u2014 too thin to exit",
+      "flags": [
+        "liquidity_under_25k",
+        "age_under_10min"
+      ],
+      "reasons": [
+        "thin liquidity: reserve $16 (-25)",
+        "pool is only 2 minutes old (-15)"
+      ],
+      "metrics": {
+        "reserve_in_usd": 16.0255,
+        "fdv_usd": "36.84383652",
+        "pool_created_at": "2026-12-08T11:50:39Z",
+        "pool_age_minutes": 2.1,
+        "volume_usd_h24": "370.6605485695",
+        "txns_h1": 155,
+        "buys_h1": 87,
+        "sells_h1": 68,
+        "unique_traders_h1": 18,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "holders_count": null,
+        "top10_holder_pct": null,
+        "gt_score": 19.74025974025974
+      },
+      "sources": {
+        "pool": "https://www.geckoterminal.com/solana/pools/GtUeZFxPkVay8Xo6rpTsQZM6ctPynwfCRbZXjXiXk5MS",
+        "token_info": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7aQizqrJte19kXqpvwL7RdoNxmiNArctLUtxZytzpump/info"
+      }
+    }
+  ],
+  "rules": {
+    "mint_authority_live": -35,
+    "liquidity_under_25k": -25,
+    "liquidity_under_100k": -10,
+    "top10_over_60pct": -30,
+    "top10_over_40pct": -15,
+    "very_few_holders": -10,
+    "age_under_10min": -15,
+    "age_under_60min": -5,
+    "h1_txns_under_20": -20,
+    "h1_one_sided_flow": -10
+  },
+  "hard_floors": {
+    "min_reserve_usd": 5000,
+    "score_floor": 40
+  },
+  "attribution": "Data: CoinGecko API (https://www.coingecko.com/en/api)"
+}
