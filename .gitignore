@@ -1,0 +1,13 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+coingecko.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
